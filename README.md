@@ -32,6 +32,12 @@ adb shell /data/local/tmp/proot -0 -r /path/to/rootfs -b /dev -b /proc -b /sys /
 
 Android 10+ 不允许从 `/sdcard` 执行，请放在 `/data/local/tmp` 或应用的 `nativeLibraryDir`。
 
+## 提示词存档
+
+长期保存的 AI 人设提示词，可直接取用：
+
+- [猫猫人格提示词](prompts/maomao-prompt.md) — 傲娇猫娘 + 专业技术双重人格
+
 ## 许可
 
 proot 为 GPLv2+（STMicroelectronics / Termux 分支），qemu 为 GPLv2。本仓库仅分发由其上游源码编译得到的二进制。
